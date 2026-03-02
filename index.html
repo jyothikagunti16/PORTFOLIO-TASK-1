@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GUNTI JYOTHIKA | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">Jyothika</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="home">
+    <div class="home-content">
+        <h1>Hello, I'm <span>Gunti Jyothika</span></h1>
+        <p>Aspiring Web Developer | Java & Python Learner</p>
+        <button onclick="scrollToContact()">Hire Me</button>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate developer interested in Web Development,
+        AI projects, and building innovative solutions like Virtual Vogue
+        and IOMT-enabled healthcare systems.
+    </p>
+</section>
+
+<section id="skills" class="skills">
+    <h2>Technical Skills</h2>
+    <div class="skill-box">
+        <div class="card">HTML5</div>
+        <div class="card">CSS3</div>
+        <div class="card">JavaScript</div>
+        <div class="card">PHP</div>
+        <div class="card">MySQL</div>
+        <div class="card">Java</div>
+        <div class="card">Python</div>
+        <div class="card">Git & GitHub</div>
+    </div>
+</section>
+
+<section id="projects" class="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+        <h3>Online BookStore</h3>
+        <p>Online Book Store is a web-based application that allows users to browse, search, and purchase books online easily and securely.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>Online Private Tutor</h3>
+        <p>Online Private Tutor is a web-based platform that connects students with qualified tutors for personalized online learning and academic support.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>Medical Shop Application</h3>
+        <p>Online medicine ordering and inventory management system.</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="formMessage"></p>
+</section>
+
+<footer>
+    <p>© 2026 Gunti Jyothika | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
